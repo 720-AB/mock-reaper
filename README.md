@@ -1,6 +1,6 @@
 # mock-reaper
 
-~[mock-reaper banner](mock-reaper.jpg)
+![mock-reaper banner](mock-reaper.jpg)
 
 **Zero-dependency scanner for leftover mocks, stubs, and dummy data in pure Python.**  
 Part of the **Reaper Suite** — fast, stdlib-only CLI guardrails for developers and AI coding agents.
